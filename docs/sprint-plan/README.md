@@ -106,6 +106,7 @@ Even if UC-3 is rough, a demo showing UC-1 and UC-2 with live Aspire traces and 
 | [Sprint 3](sprint-03-data-pipeline-ir.md) | UC-3 IR Layer | Weeks 6–7 | QuerySpec IR, JSON Schema, schema-card ingestion, NL→IR prompt, validation |
 | [Sprint 4](sprint-04-data-pipeline-compiler.md) | UC-3 Compiler + Eval | Weeks 8–9 | IrToDslCompiler, retry loop, A/B model test, Demo Stats panel, full golden set |
 | [Sprint 5](sprint-05-demo-prep.md) | Demo Preparation | Weeks 10–11 | Demo script, latency profiling, GPU spec, stakeholder rehearsal |
+| [Sprint 6](sprint-06-routing-export-mcp.md) | Semantic Router, CSV Export & MCP Offload | Weeks 12–13 | Embedding-based intent router, bulk-result CSV export with download endpoint, optional MCP tool server |
 
 ---
 
